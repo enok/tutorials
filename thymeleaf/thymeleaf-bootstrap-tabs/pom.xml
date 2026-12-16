@@ -7,7 +7,7 @@
     <artifactId>thymeleaf-bootstrap-tabs</artifactId>
 
     <properties>
-        <bootstrap.version>4.0.0-2</bootstrap.version>
+        <bootstrap.version>5.0.0</bootstrap.version>
         <webjars-locator.version>0.30</webjars-locator.version>
         <lombok.version>1.18.2</lombok.version>
     </properties>
